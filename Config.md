@@ -9,8 +9,8 @@ Following is a list of possible configuration options followed by their default 
 ## Global
     CheckForGZIPCompression: false ... Checks all data received if it is compressed in the GZIP format, and decompresses it if detected.
 ## Client
+    Timeout: 500 ... Sets the time in milliseconds until a connection "times out" after no data received from Server.
 ### TCP
-    TcpTimeout: 500 ... Sets the time in milliseconds until a connection "times out" after no data received from Server.
     TcpKeepAlive: false ... If true, a packet of empty data will be sent to the Server in order to keep the connection alive if no data is transferred in a long period of time.
     TcpNoDelay: true ... If true, TCP sends data as soon as the call is made rather that storing the data in a buffer to be sent with other data.
     TcpRecvBufferSize: (system dependent) ... Sets the size, in bytes, of the Socket's receive data buffer.
@@ -20,6 +20,10 @@ Following is a list of possible configuration options followed by their default 
     TcpOobInline: (system dependent) ... If true, it could pose as a security risk. However, having this enabled allows the system to send and receive data asynchronously, resulting in a large performance boost.
     TcpRecvArraySize: 512 ... The size of the array to store received data in for processing. Recommended to be the same size as TcpRecvBufferSize.
     TcpConnectingTimeout: 1000 ... The time (in milliseconds) that a Client will attempt to connect to a Server without giving up.
+
+### UDP
+    Udp
+    UdpRecvArraySize: 512 ... The size of the array to store received data in for processing. Recommended to be the same size as UdpRecvBufferSize.
 ## Server
 
 # Applying the Config
