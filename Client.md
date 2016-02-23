@@ -16,4 +16,5 @@ Compression in the WrathNet Engine uses the features of the Compression class in
 **In order to enable compression in a connection,** simply add wrath.net.SessionFlag.GZIP_COMPRESSION to the list of SessionFlags in the constructor of the Client object (third argument, list of flags can be in either Array or Collection format). Both the Server and the Client must have this SessionFlag in order for compressed data to be sent (or, at least, one end has GZIP_COMPRESSION flag and other had CheckForGZIPCompression configuration option set to true for one-way compression) and received.
 
 The declaration of the Client object should look something like this:
+
     Client c = new Client(wrath.net.Protocol.TCP, new MyCustomClientListener(), new SessionFlag[]{wrath.net.SessionFlag.GZIP_COMPRESSION});
