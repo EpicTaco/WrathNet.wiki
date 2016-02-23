@@ -30,6 +30,8 @@ Following is a list of possible configuration options followed by their default 
     UdpTrafficClass: (system dependent) ... Changes the priority of the traffic, from 0 to 255. The higher the number, the higher the priority.
 
 ## Server
-
+### TCP
+    TcpBacklog: 0 ... The maximum number of Clients allowed to be queued for a connection simultaneously. If set to 0, there is no limit.
+    TcpClientRecvBufferSize: 512 ... The size (in bytes) of the array containing the data received from clients. Each client has its own buffer of this size.
 # Applying the Config
 In order to change config options, create a new file in the same folder as the executable .jar file for the program named 'netclient.cfg' for Client configuration, or 'netserver.cfg' for Server configuration. Edit the files according to the format above and save.
