@@ -22,8 +22,13 @@ Following is a list of possible configuration options followed by their default 
     TcpConnectingTimeout: 1000 ... The time (in milliseconds) that a Client will attempt to connect to a Server without giving up.
 
 ### UDP
-    Udp
+    UdpRecvBufferSize: (system dependent) ... Sets the size, in bytes, of the Socket's receive data buffer.
+    UdpSendBufferSize: (system dependent) ... Sets the size, in bytes, of the Socket's sent data buffer.
     UdpRecvArraySize: 512 ... The size of the array to store received data in for processing. Recommended to be the same size as UdpRecvBufferSize.
+    UdpBroadcast: (system dependent) ... If true, the connection can be broadcasted across a LAN.
+    UdpReuseAddress: (system dependent) ... If true, a restored connection will use the same resolved address as previously.
+    UdpTrafficClass: (system dependent) ... Changes the priority of the traffic, from 0 to 255. The higher the number, the higher the priority.
+
 ## Server
 
 # Applying the Config
