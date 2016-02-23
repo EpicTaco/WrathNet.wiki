@@ -17,7 +17,9 @@ Following is a list of possible configuration options followed by their default 
     TcpSendBufferSize: (system dependent) ... Sets the size, in bytes, of the Socket's sent data buffer.
     TcpReuseAddress: true ... If true, a restored connection will use the same resolved address as previously.
     TcpTrafficClass: (system dependent) ... Changes the priority of the traffic, from 0 to 255. The higher the number, the higher the priority.
-    TcpOobInline: (system dependent) ...
+    TcpOobInline: (system dependent) ... If true, it could pose as a security risk. However, having this enabled allows the system to send and receive data asynchronously, resulting in a large performance boost.
+    TcpRecvArraySize: 512 ... The size of the array to store received data in for processing. Recommended to be the same size as TcpRecvBufferSize.
+    TcpConnectingTimeout: 1000 ... The time (in milliseconds) that a Client will attempt to connect to a Server without giving up.
 ## Server
 
 # Applying the Config
