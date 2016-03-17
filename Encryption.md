@@ -1,0 +1,5 @@
+# Data Layer Encryption
+WrathNet Engine has a built-in data encryption layer that uses a PSK (Pre-Shared Key, like a password) and a hash salt to encrypt data before it leaves and decrypts data before it is processed. To enable this feature, simply invoke the 'enableDataCompression( PSK String here );' method in BOTH the Client object and the corresponding Server object. Data can not be properly read if the Client and Server have different keys or data encryption is only enabled on one end of the infrastructure. To disable data encryption, invoke the 'disableDataCompression();' method in both the Client object and the Server object.
+
+# SSL/TLS Encryption (TCP Only)
+To enable SSL Transport-Layer-Security encryption on a TCP Client or Server, simply append the 'wrath.net.SessionFlag.USE_SSL' to the constructor of both the Client and the Server. The Client and Server must BOTH have the USE_SSL SessionFlag present OR absent in order for communications to work. **SSL is currently a planned feature and does not work in the latest build.**
