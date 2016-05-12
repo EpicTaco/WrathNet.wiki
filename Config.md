@@ -30,10 +30,10 @@ Following is a list of possible configuration options followed by their default 
     UdpTrafficClass: (system dependent) ... Changes the priority of the traffic, from 0 to 255. The higher the number, the higher the priority.
 
 ## Server
-### TCP
+#### TCP
     TcpBacklog: 0 ... The maximum number of Clients allowed to be queued for a connection simultaneously. If set to 0, there is no limit.
     TcpClientRecvBufferSize: 512 ... The size (in bytes) of the array containing the data received from clients. Each client has its own buffer of this size.
-### UDP
+#### UDP
     UdpClientRecvBufferSize: 512 ... The size (in bytes) of the array containing the data received from clients. Each client has its own buffer of this size.
 
 # Applying the Config
